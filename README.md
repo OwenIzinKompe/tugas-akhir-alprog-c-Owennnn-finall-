@@ -42,19 +42,19 @@
 
 
   4. Tautan Dokumen Repositori dan Video Presentasi
-Usulan: https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/usulan.md#usulan-masalah-tugas-akhir-individu
+Usulan: [https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/usulan.md#usulan-masalah-tugas-akhir-individu]
 
-Rancangan: https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/rancangan.md#rancangan-program-pomodoro-dan-focus-studio
+Rancangan: [https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/rancangan.md#rancangan-program-pomodoro-dan-focus-studio]
 
-Laporan: https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/laporan.md#laporan-pengujian-dan-dokumentasi-program-pomodoro--focus-studio
+Laporan: [https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/laporan.md#laporan-pengujian-dan-dokumentasi-program-pomodoro--focus-studio]
 
-Pengujian: https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/pengujian.md#laporan-pengujian-dan-dokumentasi-program-pomodoro--focus-studio
+Pengujian: [https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/pengujian.md#laporan-pengujian-dan-dokumentasi-program-pomodoro--focus-studio]
 
-Catatan Proses: https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/catatan%20proses.md#catatan-proses-pengembangan--pomodoro--focus-studio
+Catatan Proses: [https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/catatan%20proses.md#catatan-proses-pengembangan--pomodoro--focus-studio]
 
-Pernyataan Penggunaan AI: https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/penggunaan%20ai.md#pernyataan-dan-dokumentasi-penggunaan-ai--pomodoro--focus-studio
+Pernyataan Penggunaan AI: [https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/penggunaan%20ai.md#pernyataan-dan-dokumentasi-penggunaan-ai--pomodoro--focus-studio]
 
-Link Video Presentasi: [Masukkan tautan video presentasi di sini][cite: 4]
+Link Video Presentasi: [https://youtu.be/MNHvtoh_8Ao?si=iKjRgPkOLUd8fu0l]
 
 Keterbatasan Program dan Sumber Pustaka / Kode
 Keterbatasan Program:
