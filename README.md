@@ -54,7 +54,7 @@ Catatan Proses: [https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-f
 
 Pernyataan Penggunaan AI: [https://github.com/OwenIzinKompe/tugas-akhir-alprog-c-Owennnn-finall-/blob/main/docs/penggunaan%20ai.md#pernyataan-dan-dokumentasi-penggunaan-ai--pomodoro--focus-studio]
 
-Link Video Presentasi: [https://youtu.be/MNHvtoh_8Ao?si=iKjRgPkOLUd8fu0l]
+Link Video Presentasi: [https://youtu.be/fetivzhl2tc?si=EU5Gl31UshsPDMI6]
 
 Keterbatasan Program dan Sumber Pustaka / Kode
 Keterbatasan Program:
@@ -63,4 +63,4 @@ Keterbatasan Program:
 
 2. Belum tersedia fitur pengubahan (edit) atau penghapusan (delete) sesi yang sudah tercatat di dalam larik.
 
-Sumber Pustaka & Kode: Menggunakan pustaka standar bahasa C (<stdio.h>, <string.h>) serta struktur data, fungsi, dan algoritma yang disusun secara mandiri untuk keperluan tugas akhir mata kuliah.[cite: 4]
+Sumber Pustaka & Kode: Menggunakan pustaka standar bahasa C (<stdio.h>, <string.h>) serta struktur data, fungsi, dan algoritma yang disusun secara mandiri untuk keperluan tugas akhir mata kuliah.
